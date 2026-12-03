@@ -1,107 +1,207 @@
-[![MasterHead](https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif)](https://dc.io)
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="100%" />
+</div>
 
 <h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Deepak+Chauhan!;&color=00eaff" />
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=650&height=70&duration=3500&lines=Hi+There!+👋;+I'm+Deepak+Chauhan!;+Software+Developer;+Full+Stack+%7C+AI+Enthusiast&color=00eaff" />
 </h1>
 
-<h3 align="center">A passionate Software Developer from India</h3>
-
-<img align="right" alt="coding" width="400" src="https://user-images.githubusercontent.com/74038190/235224431-e8c8c12e-6826-47f1-89fb-2ddad83b3abf.gif">
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=dc-hub0&label=Profile%20views&color=0e75b6&style=flat" alt="dc-hub0" /> </p>
-
-- 🌱 I’m currently learning **MERN Stack**
-- 👯 I’m looking to collaborate on **Web Development**
-- 💬 Ask me about **HTML, CSS, JavaScript, Node.js, React.js**
-- 📫 How to reach me **deepakcchauhan07@gmail.com**
-- ⚡ Fun fact **Your heart can continue beating even when separated from your body. This is because it has its own electrical system.**
-
-<h3 align="left">Connect with me:-</h3>
-<p align="left">
-  <a href="https://www.linkedin.com/in/deepak-chauhan-946980280/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="deepakchauhan" height="30" width="40" /></a>
-  <a href="https://instagram.com/l_e_g_e_n_d_0_7" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="l_e_g_e_n_d_0_7" height="30" width="40" /></a>
-</p>
-
-<h3 align="left">Languages and Tools:-</h3>
-<p align="left"> 
-  <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> 
-  </a> 
-  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> 
-  </a> 
-  <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.java.com" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> 
-  </a> 
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> 
-  </a> 
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.php.net" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> 
-  </a> 
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> 
-  </a> 
-  <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> 
-    <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> 
-  </a> 
-</p>
-
-### 📊 GitHub Stats:
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dc-hub0&show_icons=true&theme=radical&bg_color=0D1117&title_color=ffffff&text_color=ffffff&icon_color=ff79c6" alt="dc-hub0 GitHub Stats" />
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=dc-hub0&show_icons=true&locale=en&layout=compact&theme=radical&bg_color=0D1117&title_color=ffffff&text_color=ffffff&icon_color=ff79c6" alt="dc-hub0 Top Languages" />
-</p>
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dc-hub0&theme=radical&background=0D1117&stroke=ffffff&ring=ff79c6&fire=ff79c6&currStreakNum=ffffff&sideNums=ffffff&dates=ffffff" alt="dc-hub0 GitHub Streak" />
-</p>
-
-### 🏆 GitHub Trophies:
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=dc-hub0&theme=radical&column=7&no-frame=true&no-bg=true" />
-</p>
-
-### ✍️ Dev Quote:
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&bg_color=0D1117&title_color=ffffff&text_color=ffffff" alt="Dev Quote" />
-</p>
-
+<h3 align="center">
+  Software Developer | Full Stack Developer | AI/GenAI Enthusiast
+</h3>
 
 <p align="center">
- <img width="1000" src="assets/github-snake.svg" alt="snake"/>
+  <img src="https://komarev.com/ghpvc/?username=dc-hub0&label=Profile%20Views&color=00eaff&style=flat-square" />
+  <img src="https://img.shields.io/github/followers/dc-hub0?label=Followers&style=flat-square&color=blue" />
 </p>
+
+---
+
+## 👨‍💻 About Me
+
+<img align="right" alt="Coding" width="350" src="https://user-images.githubusercontent.com/74038190/235224431-e8c8c12e-6826-47f1-89fb-2ddad83b3abf.gif"/>
+
+- 🎓 Pursuing MCA (2027) in Computer Applications.
+- 💻 Passionate about Software Development and Backend Engineering.
+- 🚀 Building full-stack applications and AI-powered solutions.
+- ☕ Working with Java, Python and JavaScript.
+- 🌐 Experienced with React.js, Next.js, Node.js and Flask.
+- 🤖 Interested in Generative AI, LLMs and intelligent automation.
+- ☁️ Exploring Cloud Computing, DevOps and scalable applications.
+- 🤝 Open to collaboration and software development opportunities.
+- 📫 Email: **deepakcchauhan07@gmail.com**
+
+<br clear="right"/>
+
+---
+
+## 🛠️ Technical Skills
+
+### Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,cpp,js,ts,cs" />
+</p>
+
+### Frontend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,bootstrap" />
+</p>
+
+### Backend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,flask" />
+</p>
+
+### Databases
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,sqlite,supabase" />
+</p>
+
+### Cloud, DevOps & Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,azure,gcp,docker,kubernetes,git,github,gitlab,postman,vscode,linux" />
+</p>
+
+### AI & Other Technologies
+
+- Google Gemini API
+- Vapi AI
+- Clerk Authentication
+- Prisma ORM
+- Convex
+- Neon Database
+- REST APIs
+- Authentication & Authorization
+
+---
+
+## 🚀 Featured Projects
+
+### 🤖 1. Fitronix AI – AI-Powered Fitness Assistant
+
+An AI-powered fitness and nutrition application that generates personalized workout and nutrition plans based on user inputs.
+
+**Technologies:** React.js, JavaScript, Python, Flask, Google Gemini API, Vapi AI.
+
+### 🧠 2. Sage-AI – AI Career Guidance Platform
+
+An AI-powered career guidance platform featuring resume building, mock interviews and job analytics to help users improve their career opportunities.
+
+**Technologies:** Next.js, React.js, Gemini API, Clerk, Prisma, Neon, Inngest.
+
+### 📊 3. Academic Insight – Student Performance Prediction
+
+A student performance prediction system that analyzes attendance, marks, assignments and study hours to identify academic performance patterns.
+
+**Technologies:** Python, Flask, SQLite, SQLAlchemy, KNN, Decision Tree, Random Forest.
+
+### 🎬 4. Nekoflix – Full Stack Streaming Application
+
+A full-stack streaming application featuring user authentication and content browsing.
+
+**Technologies:** React.js, JavaScript, Node.js, MongoDB.
+
+---
+
+## 🎓 Certifications
+
+<p align="center">
+  <img src="https://img.shields.io/badge/AWS-Certified%20Cloud%20Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Microsoft-Azure%20Fundamentals-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Microsoft-AI%20Developer%20Associate-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+  <img src="https://img.shields.io/badge/IBM-Cybersecurity%20Fundamentals-052FAD?style=for-the-badge&logo=ibm&logoColor=white"/>
+</p>
+
+- AWS Certified Cloud Practitioner
+- Microsoft Certified: Azure Fundamentals (AZ-900)
+- Microsoft Certified: AI Fundamentals (AI-901)
+- IBM Cybersecurity Fundamentals
+---
+
+## 🏆 Achievements & Recognition
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Google%20Cloud-Arcade%20Legend%20Tier-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Salesforce-Quest%20Top%20Performer-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white"/>
+</p>
+
+- 🥇 Achieved Legend Tier in Google Cloud Arcade.
+- 🎖️ Earned multiple Google Cloud Arcade badges.
+- 🏆 Ranked #1 among participants in a Salesforce-related Quest.
+- 🚀 Developed multiple full-stack and AI-powered applications.
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=dc-hub0&show_icons=true&theme=radical&bg_color=0D1117&title_color=00eaff&text_color=ffffff&icon_color=ff79c6&hide_border=true" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dc-hub0&layout=compact&theme=radical&bg_color=0D1117&title_color=00eaff&text_color=ffffff&hide_border=true" />
+</p>
+
+<p align="center">
+  <img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=dc-hub0&theme=radical&background=0D1117&stroke=ffffff&ring=00eaff&fire=ff79c6&currStreakNum=ffffff&sideNums=ffffff&dates=ffffff&hide_border=true" />
+</p>
+
+---
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=dc-hub0&theme=radical&no-frame=true&no-bg=true&margin-w=10&row=2&column=4" width="100%" />
+</p>
+
+---
+
+## 🐍 My Contribution Journey
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dc-hub0/dc-hub0/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dc-hub0/dc-hub0/output/github-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/dc-hub0/dc-hub0/output/github-snake.svg" width="100%" />
+  </picture>
+</p>
+
+---
+
+## 💡 Currently Focusing On
+
+- ☕ Strengthening Java and Data Structures & Algorithms.
+- 🌐 Building modern full-stack applications.
+- 🤖 Exploring Generative AI, LLMs and AI integrations.
+- ☁️ Learning cloud-native development and DevOps.
+- 🚀 Improving problem-solving and software engineering skills.
+
+---
+
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/deepak-chauhan-946980280/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://github.com/dc-hub0">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="mailto:deepakcchauhan07@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=22&center=true&vCenter=true&width=600&height=50&duration=3500&lines=Thanks+for+visiting+my+profile!;Let's+build+something+awesome+together!&color=00eaff"/>
+</p>
+
+<h3 align="center">✨ Building Ideas. Writing Code. Creating Impact. ✨</h3>
